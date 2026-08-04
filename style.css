@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    background-color: rgb(234, 42, 42);
+    cursor: url("imgs/restaTheMouse.cur") 32 32, auto;
+    /* cursor:url(http://www.javascriptkit.com/dhtmltutors/cursor-hand.gif), auto; */
+}
+
+
+
+#section-left, #section-right, #section-aux {
+    display: flex;
+    height: 100%;
+    align-items: top;
+    justify-content: center;
+    padding-top: 4rem;
+}
+
+#section-aux {
+    display: none;
+}
+
+section img {
+    width: 100%;
+    height:min-content;
+}
+
+#section-middle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align:center;
+}
+
+section {
+    padding: 1rem;
+}
+
+.header {
+    display: flex;
+    padding: 1rem;
+    gap: 1rem;
+    text-align: center;
+    text-wrap: pretty;
+
+}
+
+.header img {
+    width: auto;
+    height: 10rem;
+    border-radius: 100px;
+    border: 4px white solid;
+}
+
+h1 {
+    font-size: 5rem;
+}
+
+h2 {
+    font-size: 2rem;
+    text-wrap: balance;
+    margin-bottom: 2rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+.side-pic {
+    width: 100%;
+}
+
+.redditLink a {
+    text-decoration: none;
+    cursor: inherit;
+    font: inherit;
+}
+
+.redditLink {
+    text-decoration: underline;
+    padding: 0;
+    margin: 0 0.1rem;
+    font-family: sans-serif;
+    margin: 0 4px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 4px;
+    font-size: smaller;
+    cursor: url("imgs/restaTheMousePointer.cur") 32 32, auto;
+    transition: all ease 0.2s;
+}
+
+br {
+    height: 2rem;
+}
+
+.redditLink:hover {
+    box-shadow: 0 0 10px black;
+    padding: 0.3rem 0;
+    background-color: rgb(114, 0, 0);
+    text-decoration: none;
+    border-radius: 100px;
+}
+
+
+@media (max-width: 1420px) {
+    .header {
+        flex-direction: column;
+    }
+
+    .header img {
+        margin: auto auto;
+    }
+}
+
+@media (max-width: 1050px) {
+    h1 {
+        font-size: 3.6rem;
+    }
+}
+
+
+
+@media (max-width: 800px) {
+    body {
+        grid-template-rows: 1fr 2fr 1fr;
+        grid-template-columns: 1fr;
+    }
+
+    #section-left {
+        display: none;
+    }
+
+    #section-aux {
+        display: flex;
+    }
+
+    section img {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    h1 {
+        font-size: 5rem;
+    }
+}
+
+@media (max-width: 530px) {
+
+    h1 {
+        font-size: 3.5rem;
+    }
+}
